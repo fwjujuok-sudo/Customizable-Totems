@@ -1,3 +1,4 @@
 {"schemaVersion":1,"id":"customizabletotems","version":"${version}","name":"Customizable Totems","description":"Paint your totem or turn it into a player skin.","environment":"client",
+"authors":["NexusStudios"],"icon":"assets/customizabletotems/icon.png",
 "entrypoints":{"client":["com.customizabletotems.CustomizableTotems"]},
 "depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
